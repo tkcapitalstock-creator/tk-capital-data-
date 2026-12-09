@@ -1,145 +1,138 @@
 {
-  "updated_at": "2026-12-09T00:57:12.353917+09:00",
+  "updated_at": "2026-12-09T10:46:35.611767+09:00",
   "items": [
     {
-      "code": "1550",
-      "name": "ＭＸＳ外株",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593488.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "1557",
+      "name": "ＳＰＤＲ５００",
+      "title": "2026年9月期 State Street SPDR S&P500 ETF決算短信",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593621.pdf",
+      "pubdate": "2026-12-09T10:40:00+09:00"
     },
     {
-      "code": "1597",
-      "name": "ＭＸＳ　Ｊリート",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593489.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "16714",
+      "name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593625.pdf",
+      "pubdate": "2026-12-09T10:25:00+09:00"
     },
     {
-      "code": "2530",
-      "name": "ＭＸＳ中国Ａ株１８０",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593490.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "13294",
+      "name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593572.pdf",
+      "pubdate": "2026-12-09T10:00:00+09:00"
     },
     {
-      "code": "2558",
-      "name": "ＭＸＳ米株ＳＰ５００",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593491.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "2438",
+      "name": "Ｇ－アスカネット",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式 取得終了並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261207592865.pdf",
+      "pubdate": "2026-12-09T10:00:00+09:00"
     },
     {
-      "code": "2559",
-      "name": "ＭＸＳ全世界株式",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593492.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "3948",
+      "name": "光ビジネス",
+      "title": "2026年12月期通期業績予想の修正に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593537.pdf",
+      "pubdate": "2026-12-09T10:00:00+09:00"
     },
     {
-      "code": "2630",
-      "name": "ＭＸＳ米株ＳＰ５ヘ有",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593493.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "459A",
+      "name": "野村高利回りＪリート",
+      "title": "ＥＴＦの収益分配金見込額のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593533.pdf",
+      "pubdate": "2026-12-09T10:00:00+09:00"
     },
     {
-      "code": "2631",
-      "name": "ＭＸＳナス１００",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593494.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "585A4",
+      "name": "Ｅ－ＪＡＭＰＦＭ",
+      "title": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593527.pdf",
+      "pubdate": "2026-12-09T10:00:00+09:00"
     },
     {
-      "code": "2632",
-      "name": "ＭＸＳナス１００ヘ有",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593495.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "6493",
+      "name": "ＮＩＴＴＡＮ",
+      "title": "2027年3月期第2四半期（中間期）決算説明会資料",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593481.pdf",
+      "pubdate": "2026-12-09T10:00:00+09:00"
     },
     {
-      "code": "383A",
-      "name": "ＭＸＳＳＰ５００均等",
-      "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593496.pdf",
-      "pubdate": "2026-12-08 18:52:00"
+      "code": "3905",
+      "name": "Ｇ－データセクション",
+      "title": "主要株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261209592897.pdf",
+      "pubdate": "2026-12-09T09:30:00+09:00"
     },
     {
-      "code": "2552",
-      "name": "上場Ｊリート偶数月",
-      "title": "ＥＴＦの収益分配のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593477.pdf",
-      "pubdate": "2026-12-08 18:40:00"
+      "code": "16724",
+      "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593547.pdf",
+      "pubdate": "2026-12-09T09:15:00+09:00"
     },
     {
-      "code": "2901",
-      "name": "ウェルディッシュ",
-      "title": "第70期定時株主総会の継続会の開催日等に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593468.pdf",
-      "pubdate": "2026-12-08 18:30:00"
+      "code": "16724",
+      "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593549.pdf",
+      "pubdate": "2026-12-09T09:15:00+09:00"
     },
     {
-      "code": "2901",
-      "name": "ウェルディッシュ",
-      "title": "臨時株主総会招集のための基準日設定に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593473.pdf",
-      "pubdate": "2026-12-08 18:30:00"
+      "code": "5757",
+      "name": "ＣＫサンエツ",
+      "title": "連結子会社である三谷伸銅株式会社による事業譲受に係る公正取引委員会からの排除措置命令を行わない旨の通知受領について",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593474.pdf",
+      "pubdate": "2026-12-09T08:55:00+09:00"
     },
     {
-      "code": "581A",
-      "name": "Ｇ－ＧＯ",
-      "title": "自己株式取得に係る事項の決定に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593249.pdf",
-      "pubdate": "2026-12-08 18:30:00"
+      "code": "656A",
+      "name": "Ｇ－オルガナイズ",
+      "title": "2026年9月期 決算説明資料",
+      "url": "https://www.release.tdnet.info/inbs/140120261209592893.pdf",
+      "pubdate": "2026-12-09T08:30:00+09:00"
     },
     {
-      "code": "3777",
-      "name": "Ｇ－環境フレンドリー",
-      "title": "（経過開示）苫小牧AI データセンター事業の進捗状況及び今後の見通しについて",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593450.pdf",
-      "pubdate": "2026-12-08 18:00:00"
+      "code": "673A",
+      "name": "Ｇ－ＮＯＴＡ",
+      "title": "東京証券取引所グロース市場への上場に伴う当社決算情報等のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593348.pdf",
+      "pubdate": "2026-12-09T08:00:00+09:00"
     },
     {
-      "code": "4996",
-      "name": "クミアイ化",
-      "title": "通期連結業績予想の修正及び個別業績見込と前期実績値との差異に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593255.pdf",
-      "pubdate": "2026-12-08 18:00:00"
+      "code": "673A",
+      "name": "Ｇ－ＮＯＴＡ",
+      "title": "事業計画及び成長可能性に関する事項について",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593377.pdf",
+      "pubdate": "2026-12-09T08:00:00+09:00"
     },
     {
-      "code": "4996",
-      "name": "クミアイ化",
-      "title": "営業外収益及び特別損失計上（個別）に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208592887.pdf",
-      "pubdate": "2026-12-08 18:00:00"
+      "code": "673A",
+      "name": "Ｇ－ＮＯＴＡ",
+      "title": "主要株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593383.pdf",
+      "pubdate": "2026-12-09T08:00:00+09:00"
     },
     {
-      "code": "7956",
-      "name": "ピジョン",
-      "title": "組織の一部改正および人事異動のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593013.pdf",
-      "pubdate": "2026-12-08 18:00:00"
+      "code": "9335",
+      "name": "Ｐ－テクノＣ",
+      "title": "札幌証券取引所 Sapporo PRO Frontier Market への上場（重複上場）のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261208592998.pdf",
+      "pubdate": "2026-12-09T08:00:00+09:00"
     },
     {
-      "code": "7956",
-      "name": "ピジョン",
-      "title": "監査等委員会設置会社への移行に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593051.pdf",
-      "pubdate": "2026-12-08 18:00:00"
+      "code": "9335",
+      "name": "Ｐ－テクノＣ",
+      "title": "札幌証券取引所 Sapporo PRO Frontier Market への上場に伴う当社決算情報等のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593017.pdf",
+      "pubdate": "2026-12-09T08:00:00+09:00"
     },
     {
-      "code": "7956",
-      "name": "ピジョン",
-      "title": "（開示事項の経過）米国子会社（特定子会社）の設立及び資金の借入れに関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593078.pdf",
-      "pubdate": "2026-12-08 18:00:00"
-    },
-    {
-      "code": "8795",
-      "name": "Ｔ＆ＤＨＤ",
-      "title": "Allianzの米国年金保険契約を受再する再保険サイドカーへの出資",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592418.pdf",
-      "pubdate": "2026-12-08 18:00:00"
+      "code": "9335",
+      "name": "Ｐ－テクノＣ",
+      "title": "流動性プロバイダー（札幌証券取引所 Sapporo PRO Frontier Market）の指定のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261208593023.pdf",
+      "pubdate": "2026-12-09T08:00:00+09:00"
     }
   ]
 }
