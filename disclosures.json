@@ -1,208 +1,229 @@
 {
-  "updated_at": "2026-12-16T12:55:54.717722+09:00",
+  "updated_at": "2026-12-17T11:52:17.334625+09:00",
   "items": [
     {
-      "code": "15574",
-      "name": "Ｅ－ＳＳＧＡＴＣ",
-      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597622.pdf",
-      "pubdate": "2026-12-16T12:45:00+09:00"
-    },
-    {
-      "code": "13264",
-      "name": "Ｅ－ワールド",
-      "title": "SPDRゴールド・シェアに関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597621.pdf",
-      "pubdate": "2026-12-16T12:40:00+09:00"
-    },
-    {
-      "code": "13494",
-      "name": "Ｅ－ＳＳＧＡ－ＳＩＮ",
-      "title": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597620.pdf",
-      "pubdate": "2026-12-16T12:35:00+09:00"
-    },
-    {
-      "code": "3777",
-      "name": "Ｇ－環境フレンドリー",
-      "title": "Ubon Bio Ethanol Public Company Limitedとのバイオエタノール原料向けソルガムの開発に関する事業協力覚書締結のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597566.pdf",
-      "pubdate": "2026-12-16T12:30:00+09:00"
-    },
-    {
-      "code": "587A4",
-      "name": "Ｅ－インベスコＱＱＱ",
-      "title": "インベスコQQQトラスト シリーズ1 に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597598.pdf",
-      "pubdate": "2026-12-16T12:15:00+09:00"
-    },
-    {
-      "code": "3045",
-      "name": "カワサキ",
-      "title": "代表取締役の異動に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597556.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "3070",
-      "name": "Ｇ－ジェリービーンズ",
-      "title": "当社連結子会社による株式会社三紅の株式取得に関する基本合意締結のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597442.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "3070",
-      "name": "Ｇ－ジェリービーンズ",
-      "title": "当社連結子会社による株式会社三紅の株式取得に関する基本合意締結のお知らせ 補足説明資料",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597524.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "557A",
-      "name": "Ｐ－フェリエスト",
-      "title": "取締役の逝去及び欠員に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597558.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "5616",
-      "name": "Ｇ－雨風太陽",
-      "title": "株主優待制度の一部変更に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597496.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "624A",
-      "name": "かがやきＨＤ",
-      "title": "株式会社ベストプランの株式取得（子会社化）に向けた株式譲渡契約書の締結に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597297.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "624A",
-      "name": "かがやきＨＤ",
-      "title": "2027年６月期配当予想の修正に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597298.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
-    },
-    {
-      "code": "9425",
-      "name": "ＲｅＹｕｕＪａｐａｎ",
-      "title": "2026年10月期 通期決算説明資料",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597470.pdf",
-      "pubdate": "2026-12-16T12:00:00+09:00"
+      "code": "1897",
+      "name": "金下建設",
+      "title": "業績予想および配当予想の修正（特別配当）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261211595560.pdf",
+      "pubdate": "2026-12-17T11:30:00+09:00"
     },
     {
       "code": "20704",
       "name": "Ｎ－三菱ＵＦＪ証ＨＤ",
       "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597472.pdf",
-      "pubdate": "2026-12-16T11:30:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261217598194.pdf",
+      "pubdate": "2026-12-17T11:30:00+09:00"
     },
     {
-      "code": "4596",
-      "name": "Ｇ－窪田製薬ＨＤ",
-      "title": "（開示事項の経過）エミクススタト塩酸塩「Retakubo」の最終製剤（経口錠剤）製造開始に伴う 第２マイルストーン対価受領のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597492.pdf",
-      "pubdate": "2026-12-16T11:30:00+09:00"
+      "code": "3153",
+      "name": "八洲電機",
+      "title": "自己株式の取得及び自己株式立会外買付取引(ToSTNeT-3)による自己株式の取得結果に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597937.pdf",
+      "pubdate": "2026-12-17T11:30:00+09:00"
     },
     {
-      "code": "6625",
-      "name": "ＪＡＬＣＯ　ＨＤ",
-      "title": "第１回無担保転換社債型新株予約権付社債の発行による調達資金の使途変更に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597540.pdf",
-      "pubdate": "2026-12-16T11:30:00+09:00"
+      "code": "3634",
+      "name": "ソケッツ",
+      "title": "重複上場記念株主優待実施に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593635.pdf",
+      "pubdate": "2026-12-17T11:30:00+09:00"
     },
     {
-      "code": "6625",
-      "name": "ＪＡＬＣＯ　ＨＤ",
-      "title": "系統用蓄電池事業に係る匿名組合出資持分の追加取得及び大田原特別高圧蓄電所事業への出資参画に関する合意書締結のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597526.pdf",
-      "pubdate": "2026-12-16T11:30:00+09:00"
+      "code": "7409",
+      "name": "Ｇ－ＡｅｒｏＥｄｇｅ",
+      "title": "チタンアルミブレード新材料の仏SAFRAN社による工程認証取得に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598099.pdf",
+      "pubdate": "2026-12-17T11:30:00+09:00"
     },
     {
-      "code": "373A",
-      "name": "Ｇ－リップス",
-      "title": "株主優待クーポンの利用再開および今後の対応に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597431.pdf",
-      "pubdate": "2026-12-16T11:00:00+09:00"
+      "code": "8011",
+      "name": "三陽商",
+      "title": "主要株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598307.pdf",
+      "pubdate": "2026-12-17T11:30:00+09:00"
     },
     {
-      "code": "452A",
-      "name": "ｉＳＳＰカバコ",
-      "title": "ＥＴＦの収益分配金見込額のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597506.pdf",
-      "pubdate": "2026-12-16T11:00:00+09:00"
-    },
-    {
-      "code": "453A",
-      "name": "ｉＳ米債カバコ",
-      "title": "ＥＴＦの収益分配金見込額のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597507.pdf",
-      "pubdate": "2026-12-16T11:00:00+09:00"
-    },
-    {
-      "code": "492A",
-      "name": "ＯｎｅＪ高クーポン",
-      "title": "ETFの収益分配金見込額のお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597517.pdf",
-      "pubdate": "2026-12-16T11:00:00+09:00"
+      "code": "4462",
+      "name": "石原ケミカル",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597980.pdf",
+      "pubdate": "2026-12-17T11:15:00+09:00"
     },
     {
       "code": "13294",
       "name": "Ｅ－ブラックロック",
       "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597474.pdf",
-      "pubdate": "2026-12-16T10:30:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261217598111.pdf",
+      "pubdate": "2026-12-17T11:00:00+09:00"
     },
     {
-      "code": "9890",
-      "name": "マキヤ",
-      "title": "株式の立会外分売終了についてのお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597458.pdf",
-      "pubdate": "2026-12-16T10:30:00+09:00"
+      "code": "3352",
+      "name": "バッファロー",
+      "title": "主要株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216598057.pdf",
+      "pubdate": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "code": "7590",
+      "name": "タカショー",
+      "title": "財務上の特約が付された既存コミットメントライン契約に基づく借入の実施について",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598101.pdf",
+      "pubdate": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "code": "9413",
+      "name": "テレ東ＨＤ",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598210.pdf",
+      "pubdate": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "code": "3174",
+      "name": "ハピネス＆Ｄ",
+      "title": "（開示内容の変更）資本金及び資本準備金の額の減少並びに剰余金の処分の効力発生日の変更に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598154.pdf",
+      "pubdate": "2026-12-17T10:30:00+09:00"
+    },
+    {
+      "code": "1479",
+      "name": "ｉＦＭＳＣＩ人材設備",
+      "title": "「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598146.pdf",
+      "pubdate": "2026-12-17T10:00:00+09:00"
     },
     {
       "code": "16714",
       "name": "Ｅ－シンプレクス",
       "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597439.pdf",
-      "pubdate": "2026-12-16T10:00:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261217598139.pdf",
+      "pubdate": "2026-12-17T10:00:00+09:00"
     },
     {
       "code": "585A4",
       "name": "Ｅ－ＪＡＭＰＦＭ",
       "title": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597395.pdf",
-      "pubdate": "2026-12-16T10:00:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261217598084.pdf",
+      "pubdate": "2026-12-17T10:00:00+09:00"
+    },
+    {
+      "code": "680A",
+      "name": "パイフォトニクス",
+      "title": "当社ウェブサイトの閲覧障害に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216597862.pdf",
+      "pubdate": "2026-12-17T10:00:00+09:00"
     },
     {
       "code": "3825",
       "name": "ＲＥＭＩＸ",
       "title": "（開示事項の経過）暗号資産（ビットコイン）の追加購入に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597154.pdf",
-      "pubdate": "2026-12-16T09:30:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261216597438.pdf",
+      "pubdate": "2026-12-17T09:30:00+09:00"
+    },
+    {
+      "code": "7064",
+      "name": "ハウテレビジョン",
+      "title": "株式の立会外分売終了に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261020553321.pdf",
+      "pubdate": "2026-12-17T09:30:00+09:00"
+    },
+    {
+      "code": "4490",
+      "name": "Ｇ－ビザスク",
+      "title": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
+      "pubdate": "2026-12-17T09:00:00+09:00"
+    },
+    {
+      "code": "2160",
+      "name": "Ｇ－ＧＮＩ",
+      "title": "B型慢性肝炎に起因する肝線維症および初期肝硬変治療薬CONPRAY（F351）の中国における新薬承認取得に関する追加のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216598035.pdf",
+      "pubdate": "2026-12-17T08:50:00+09:00"
+    },
+    {
+      "code": "153A",
+      "name": "Ｇ－カウリス",
+      "title": "2026年12月期 配当予想の修正（増配）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598072.pdf",
+      "pubdate": "2026-12-17T08:40:00+09:00"
+    },
+    {
+      "code": "153A",
+      "name": "Ｇ－カウリス",
+      "title": "資本金及び資本準備金の額の減少（減資）に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598071.pdf",
+      "pubdate": "2026-12-17T08:40:00+09:00"
     },
     {
       "code": "16724",
       "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
       "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597404.pdf",
-      "pubdate": "2026-12-16T09:20:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261217598076.pdf",
+      "pubdate": "2026-12-17T08:30:00+09:00"
     },
     {
       "code": "16724",
       "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
       "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
-      "url": "https://www.release.tdnet.info/inbs/140120261216597405.pdf",
-      "pubdate": "2026-12-16T09:20:00+09:00"
+      "url": "https://www.release.tdnet.info/inbs/140120261217598077.pdf",
+      "pubdate": "2026-12-17T08:30:00+09:00"
     },
     {
-      "code": "4576",
-      "name": "Ｇ－ＤＷＴＩ",
-      "title": "フックス角膜内皮変性症治療剤「K-321」のグローバル第III相臨床試験の結果及び今後の方針に関するお知らせ",
-      "url": "https://www.release.tdnet.info/inbs/140120261215597261.pdf",
-      "pubdate": "2026-12-16T08:45:00+09:00"
+      "code": "2914",
+      "name": "ＪＴ",
+      "title": "Imperial Brands PLC に対する買収提案の可能性について",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598079.pdf",
+      "pubdate": "2026-12-17T08:30:00+09:00"
+    },
+    {
+      "code": "4587",
+      "name": "ペプチドリーム",
+      "title": "Eli Lilly社とのPDPS技術移転に関する提携の延長および拡大のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261217597870.pdf",
+      "pubdate": "2026-12-17T08:30:00+09:00"
+    },
+    {
+      "code": "677A",
+      "name": "Ｇ－ＦＯＬＩＯ",
+      "title": "東京証券取引所グロース市場への上場に伴う当社グループ決算情報等のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597337.pdf",
+      "pubdate": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "code": "677A",
+      "name": "Ｇ－ＦＯＬＩＯ",
+      "title": "事業計画及び成長可能性に関する事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597363.pdf",
+      "pubdate": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "code": "677A",
+      "name": "Ｇ－ＦＯＬＩＯ",
+      "title": "主要株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597362.pdf",
+      "pubdate": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "code": "680A",
+      "name": "パイフォトニクス",
+      "title": "事業計画及び成長可能性に関する事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261216598026.pdf",
+      "pubdate": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "code": "680A",
+      "name": "パイフォトニクス",
+      "title": "名古屋証券取引所ネクスト市場への上場に伴う当社決算情報等のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261216598032.pdf",
+      "pubdate": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "code": "4462",
+      "name": "石原ケミカル",
+      "title": "（訂正）「自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ」の一部訂正について",
+      "url": "https://www.release.tdnet.info/inbs/140120261217597868.pdf",
+      "pubdate": "2026-12-17T07:45:00+09:00"
     }
   ]
 }
