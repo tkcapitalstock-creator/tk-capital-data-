@@ -1,10 +1,45 @@
 {
-  "updated_at": "2026-12-18T05:26:59.703755+09:00",
+  "updated_at": "2026-12-18T08:48:32.295238+09:00",
   "items": [
     {
-      "source": "システム",
-      "title": "ニュースの取得に失敗しました（次回の自動更新をお待ちください）",
-      "url": "https://news.google.com/home?hl=ja&gl=JP&ceid=JP:ja"
+      "source": "Googleニュース",
+      "title": "Google ニュース",
+      "url": "https://news.google.com/"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "読む政治：強制捜査の報告でも… 小泉防衛相「私の中では格闘技イベント」",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAySGtETWtocHZucEk1OUkxQ1pCa21obnBUMTBWekhkWjJ0NEVLeHN4dUxpMTN4OVFUMXljTm96cVR4ZWY0UnU3WVo5UmJ5N2s1bFlyMVdhVmhuSWFPYWwyOFhxOEc3bUNF?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpZXBIbS13eHhVeUZBeE5NY3VkVS1YNklMcFk2Nm0zTU9aay0wNFp1Q1lXUzFyUW1UYXhKZEh6cURFdlZnODREaEZMTGczdmY4VENiS3ZuUlMtUkpRVkJVatIBZkFVX3lxTE9YeW1qQUtja2JneURHV0k3YVI2Tm1TcDk3bUxYMWtLYWFaWm50RmZ5eml6LWkzbzBlTXZZYjc4djFzTzQ2anZaeVlrVTg4amNGWkJHNk1XWmh4VFVkY1BIQml5dU5mZw?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "非核三原則「持ち込ませず」例外明記を断念 政府、自民反発で",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUzNmMF9ZSmtWaXpSbi1MbDJHU3lHSk5hVWkwOHVVX1AxUDFHdEpuZHFhanB4WG9VQzNTdGN0ZEE0N3N5aS1QRTIyVjUzNFVLN0FJMTBTYkNGTF9iSVl6d0FlVERZcGpKOGptOA?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "【今後の雪】21日（月）にかけて関東甲信は“真っ白”に… 週末20日（日）にも東京都心では初雪の可能性 南岸低気圧と寒気の流入が影響か 気象庁情報／雨・雪・風のシミュレーション",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZeU5ZaEt5VllVVVNkZk1nTTFPbnhWY25nTnFQTG9OcWhWTkNSblVQNUpuakdDdXRuWkFIZnZnY3VQU2djVmdLemwxck1mc282ZGZqVWZ5N2F4RkE2RjZYZEpjYURZVzMwalE?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "非公選制の貴族院廃止 英首相計画",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DMjhTRUhjODFCMGRzUFRTYmVGSkxzSFF5TWhJb3RMN1RuQ2pDaVZkR2xOSm03RmxvcElIZlk5OEdJRWpTNEt5QjRwSE51TnZ1?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "週間天気予報 週末は南岸低気圧の影響 20日(日)は関東平野部も雪の可能性",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VUDNFUWFINDhINDY3V1RBNFlTcHl6bzRHMEQ2WURJMGpVT0JvNGtCZmNvWmxtVHBIbFZjOFVPZXQyQ0pJLTZ4b2x3SGtoZ0ZGTUI2VA?oc=5"
     }
   ]
 }
