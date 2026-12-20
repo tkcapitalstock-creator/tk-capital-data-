@@ -1,10 +1,45 @@
 {
-  "updated_at": "2026-12-20T21:41:26.840055+09:00",
+  "updated_at": "2026-12-21T02:31:06.901369+09:00",
   "items": [
     {
-      "source": "システム",
-      "title": "ニュースの取得に失敗しました（次回の自動更新をお待ちください）",
-      "url": "https://news.google.com/home?hl=ja&gl=JP&ceid=JP:ja"
+      "source": "Googleニュース",
+      "title": "Google ニュース",
+      "url": "https://news.google.com/"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "【独自】3尉、違約金100万円超支払う 「訓練」主催の陸自OBに（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMmhJYnNfUjFMWnVsbExuX0cwMFl4MHU2RjYtbXlDa0xJVGFLZ0VKWWVfbTlvbHExWWk2X1VZOFJfM0l1ZTZnSFQ1UE41OXBwZThrTTZ3RTZTeDkweG03Tlh4T3RkREdsNmpROXcwcElGMFBIOWI2MWl5ajhZV0U?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "高市内閣支持率、2ポイント低下の58% 消費税減税「効果ない」64%",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pekFVODhkUGxLQkR3THFMT01ZVjVzZE9DSXplMGF2T2p5a3N3eTVJVldfZ014RTN6eGhSVnB2cnRJbF9FYl9XZVVOaXBSbnJjeU1nZDZ0WlJELWk5QTlJSXgwc0pVbEpsZXpwMQ?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "非核三原則と原潜で決裂寸前、局面変えた維新「阿部ペーパー」 安保3文書、水面下の攻防 岐路の国防",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVERLZ3NiNDJnd2c0aUFKN3hraGhVRzFpeXp2dmxGVzk3OWdqSi1oR2Jpd1pIeUMwQllseTUtdUl0dUdFd1Z4dkxjWTJod0JOUTFjM2s0N3gyaVYyaEU3VGhURElUV2x4S2VpWWZ4bkpyaXVERlN5VGVnSUVyUjFoMnpTVUY0MDNGNW1tWXRzWlpNSEhiaTVGcVA3a1hsTTVkazE3Mmt4UWM?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "関東の雪はピーク越え 東京都心は積雪なし 朝は路面凍結に注意",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WV0cwRjdXY194UDhjWDgwazJna3JhR3IxR3M2bjYxRGlJUHJueXozVjl1MnBsdkxWckVVSHNmdlV6em15VXlLdmVMeVR0dHFsQ0ltNw?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "Ｇ２０の高市首相、トランプ氏執務室での様子や笑顔交え議論の写真をホワイトハウス公開",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TWG5PRFZkbHVNVFZnYUg1a1lpcnJIUFNnU1FJZ19hTTkwXzR2RDZNcTFPT1BVeVlQUkt6aHpma0RLWHNhNUYzSkVQaHV0TXFrOTRQYlh1Q1ZWWGtITTJJTU9udEp5Zw?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "【速報】佐賀県知事選挙 現職・山口祥義氏が当選確実",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91a3FVbGQ5bTc5VkpBZ2ljcFpRT2tUSGNueVBGRExSZzR6Z0NxUEUtenNISWZlamVfa3ZwUlZPR3Mzby0zckpyZ0ZtWk1Hdw?oc=5"
+    },
+    {
+      "source": "Googleニュース",
+      "title": "釣り中に海に転落、小５男児が死亡…救助のため飛び込んだ父親も搬送",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yZ2dYaXBFckJ0d014R1pQdEQzSnA1U09oSFB2TS1jZG5RSW9VN3c5czJodVFUNXVQdDZqcTBnQUJxeDhvek4xSV95aHpQU1U2NTlRRVNmc3FOdGZvXzRTWjlaNXhXWVVDdkVuMkQyYU1zQQ?oc=5"
     }
   ]
 }
