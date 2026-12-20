@@ -1,45 +1,10 @@
 {
-  "updated_at": "2026-12-20T15:17:30.078335+09:00",
+  "updated_at": "2026-12-20T21:41:26.840055+09:00",
   "items": [
     {
-      "source": "Googleニュース",
-      "title": "Google ニュース",
-      "url": "https://news.google.com/"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "バンス米副大統領が演説中、「お断りだ」「戦争終わらせろ」と激しいやじ…壇上から声荒らげる",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RckszVlJqeWVpWV9BUkFySVJkc1M0YkhjSlBfWFJSbFpxSDltSmducmRLekZhRkp5MXhiSlJfejRDa2hMLWIzcVFubWtCQUwyZFJOQnpwNzRaMkZ5cVIzOXFB?oc=5"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBicHR4cUVrSVpHTkdxTm1keV93bHpyVF9GYVYtYlBjeVBiUURmRXN2T1Zsdi1wTGYzYm5sSFB3X1NIdHg0eVM4S0pIaDJOMXhuZVUtVkFVMTFaLWtPNWpJ?oc=5"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "2人乗りオートバイとワンボックスカーが衝突 バイク運転の14歳男子中学生が意識不明の重体 どちらかが信号無視か 愛知・北名古屋市（FNNプライムオンライン（フジテレビ系））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uT3B4dlJtTGFEVDNiZHJFTFk1QVVvTEZ0eXBqQlZ1SkpDSUN1R0FBY1RONnhhQ3hTZEVLeWZEUW9KNVRXdm00b0ZEUTdTc01aSEZzc0Z2SnVmRHVINVZ6WGI2MkpMbkVoVXVDbzdBMG1uc1Z0bHJuWjlkUUtmVzg?oc=5"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "安保3文書「手放し歓迎ムード」から一転、米国防総省当局者が防衛費増額を改めて要求（産経新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSXZBS2t2Qzh2dWVVclM5eEgtZFBEY3h5YVlRX3BHSDVBWnRCU1U1SVd3TnJNd1ZUN0RDVEtuZzNsRXpwMzBSWTY5Z05zcmVYSmhSemo4azhTNFctN2lIcWo2bHRvdGJIb01MYXBlRXFSeXhqRWpkeU1fQjZSVVU?oc=5"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "陸自トップ、なぜ「沈黙」 小泉防衛相も直接報告求めず―揺らぐ文民統制・３尉死亡事件",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcDdnbmZTM0x2QzBERXFSQm92UmFrWjRYSkJrQnkxdUpOdUtNTXpsSWJHYlh6NkI5NnZvYnF2Q09uNTIzaUo5cXEwdENLTllhdkQ0U0FMMGE2S1RIVkRMaGhrbw?oc=5"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "週刊地震情報 2026.12.20 北海道東方沖でM7.4 3回目の北海道・三陸沖後発地震注意情報",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwM18wMFNhN09IVElORVNSdXBtNnhkNlZWdFFzMlJGcXF3TS1PV0o2NjdSeFRHMUdZYmxkM0dhcEZoaEJTS3ZQT0Z3M0swRXBNS3I5Mg?oc=5"
-    },
-    {
-      "source": "Googleニュース",
-      "title": "東海や関東甲信 平地も雪の見込み",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTQ0QzTFJPenpKa191SVI5Q3FpSmROcVUwQ0Q4T3VENFpZMFAwZzNRNXUwWjJLSEc5by1LS3ZuX3VKMDlhWmU0M1R5Sm84U0VU?oc=5"
+      "source": "システム",
+      "title": "ニュースの取得に失敗しました（次回の自動更新をお待ちください）",
+      "url": "https://news.google.com/home?hl=ja&gl=JP&ceid=JP:ja"
     }
   ]
 }
