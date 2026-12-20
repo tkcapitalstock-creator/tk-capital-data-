@@ -1,145 +1,68 @@
 {
-  "updated_at": "2026-12-21T05:42:12.783401+09:00",
+  "updated_at": "2026-12-21T08:57:02.080528+09:00",
   "items": [
     {
-      "code": "680A",
-      "name": "パイフォトニクス",
-      "title": "（開示事項の経過）当社ウェブサイトの閲覧障害からの復旧に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599674.pdf",
-      "pubdate": "2026-12-18 19:30:00"
+      "code": "8411",
+      "name": "みずほ",
+      "title": "2027年3月期中間決算短信〔米国会計基準〕(連結）",
+      "url": "https://www.release.tdnet.info/inbs/140120261217598861.pdf",
+      "pubdate": "2026-12-21T08:45:00+09:00"
     },
     {
-      "code": "2612",
-      "name": "かどや製油",
-      "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599472.pdf",
-      "pubdate": "2026-12-18 19:15:00"
+      "code": "16724",
+      "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261221599732.pdf",
+      "pubdate": "2026-12-21T08:30:00+09:00"
     },
     {
-      "code": "2612",
-      "name": "かどや製油",
-      "title": "（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599669.pdf",
-      "pubdate": "2026-12-18 19:15:00"
+      "code": "16724",
+      "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261221599733.pdf",
+      "pubdate": "2026-12-21T08:30:00+09:00"
     },
     {
-      "code": "4013",
-      "name": "Ｇ－勤次郎",
-      "title": "当社運営サービスへの不正アクセスおよび一部サービスの停止に関するお知らせ（第二報）",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599571.pdf",
-      "pubdate": "2026-12-18 19:00:00"
+      "code": "4576",
+      "name": "ＤＷＴＩ",
+      "title": "東京証券取引所スタンダード市場への市場区分変更に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261214596147.pdf",
+      "pubdate": "2026-12-21T08:30:00+09:00"
     },
     {
-      "code": "6578",
-      "name": "コレックＨＤ",
-      "title": "当社グループサーバーへの不正アクセスに関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599673.pdf",
-      "pubdate": "2026-12-18 19:00:00"
+      "code": "249A",
+      "name": "Ｑ－ヒューマンＡ",
+      "title": "福岡証券取引所Q-Board市場への上場に伴う当社決算情報等のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261219599704.pdf",
+      "pubdate": "2026-12-21T08:00:00+09:00"
     },
     {
-      "code": "8798",
-      "name": "アドバンスクリエイト",
-      "title": "証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599640.pdf",
-      "pubdate": "2026-12-18 18:55:00"
+      "code": "249A",
+      "name": "Ｑ－ヒューマンＡ",
+      "title": "成長可能性に関する事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261219599703.pdf",
+      "pubdate": "2026-12-21T08:00:00+09:00"
     },
     {
-      "code": "4015",
-      "name": "Ｇ－ペイクラウドＨＤ",
-      "title": "当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ（最終報：調査結果及び再発防止策について）",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599649.pdf",
-      "pubdate": "2026-12-18 18:30:00"
+      "code": "687A",
+      "name": "コスモルート",
+      "title": "主要株主である筆頭株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261218599369.pdf",
+      "pubdate": "2026-12-21T08:00:00+09:00"
     },
     {
-      "code": "6535",
-      "name": "アイモバイル",
-      "title": "令和９年度税制改正大綱におけるふるさと納税制度の見直しについて",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599606.pdf",
-      "pubdate": "2026-12-18 18:30:00"
+      "code": "687A",
+      "name": "コスモルート",
+      "title": "名古屋証券取引所ネクスト市場への上場に伴う当社決算情報等のお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261218599320.pdf",
+      "pubdate": "2026-12-21T08:00:00+09:00"
     },
     {
-      "code": "6644",
-      "name": "大崎電",
-      "title": "不正アクセスによる情報漏えいに関するお詫びとお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599553.pdf",
-      "pubdate": "2026-12-18 18:20:00"
-    },
-    {
-      "code": "2461",
-      "name": "ファンコミ",
-      "title": "株式会社Wacworks及び株式会社Qハックジャパンの株式取得（子会社化）に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598760.pdf",
-      "pubdate": "2026-12-18 18:00:00"
-    },
-    {
-      "code": "275A",
-      "name": "ハンワホームズ",
-      "title": "資金の借入に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599643.pdf",
-      "pubdate": "2026-12-18 18:00:00"
-    },
-    {
-      "code": "402A",
-      "name": "Ｇ－アクセルスペース",
-      "title": "（開示事項の中止）Pale Blue社との軌道上実証サービス提供契約の合意解約に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599598.pdf",
-      "pubdate": "2026-12-18 18:00:00"
-    },
-    {
-      "code": "6594",
-      "name": "ニデック",
-      "title": "当社子会社の冷蔵庫製氷機用給水ポンプの一部部品における食品衛生法に基づく材質規格不適合に関するお知らせとお詫びについて",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261218599568.pdf",
-      "pubdate": "2026-12-18 18:00:00"
-    },
-    {
-      "code": "7119",
-      "name": "Ｇ－ハルメクＨＤ",
-      "title": "連結子会社間の合併に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261206592259.pdf",
-      "pubdate": "2026-12-18 18:00:00"
-    },
-    {
-      "code": "4299",
-      "name": "ハイマックス",
-      "title": "株主優待制度の一部変更（優待品目の変更）に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597710.pdf",
-      "pubdate": "2026-12-18 17:30:00"
-    },
-    {
-      "code": "4448",
-      "name": "Ｇ－ｋｕｂｅｌｌ",
-      "title": "上級執行役員及び執行役員の異動に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598785.pdf",
-      "pubdate": "2026-12-18 17:30:00"
-    },
-    {
-      "code": "4448",
-      "name": "Ｇ－ｋｕｂｅｌｌ",
-      "title": "株式会社mogのグループ会社化について",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598823.pdf",
-      "pubdate": "2026-12-18 17:30:00"
-    },
-    {
-      "code": "4448",
-      "name": "Ｇ－ｋｕｂｅｌｌ",
-      "title": "株式会社mogの株式の取得（子会社化）に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598777.pdf",
-      "pubdate": "2026-12-18 17:30:00"
-    },
-    {
-      "code": "4448",
-      "name": "Ｇ－ｋｕｂｅｌｌ",
-      "title": "株式会社Acsportのグループ会社化について",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598817.pdf",
-      "pubdate": "2026-12-18 17:30:00"
-    },
-    {
-      "code": "4448",
-      "name": "Ｇ－ｋｕｂｅｌｌ",
-      "title": "株式会社Acsportの株式の取得（子会社化）に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598741.pdf",
-      "pubdate": "2026-12-18 17:30:00"
+      "code": "687A",
+      "name": "コスモルート",
+      "title": "事業計画及び成長可能性に関する事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261218599368.pdf",
+      "pubdate": "2026-12-21T08:00:00+09:00"
     }
   ]
 }
