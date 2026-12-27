@@ -1,145 +1,40 @@
 {
-  "updated_at": "2026-12-28T05:09:37.646254+09:00",
+  "updated_at": "2026-12-28T08:57:58.024211+09:00",
   "items": [
     {
-      "code": "4819",
-      "name": "デジタルガレージ",
-      "title": "連結子会社の会社分割（新設分割）による子会社設立に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225503886.pdf",
-      "pubdate": "2026-12-25 22:00:00"
+      "code": "16724",
+      "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261227504155.pdf",
+      "pubdate": "2026-12-28T08:30:00+09:00"
     },
     {
-      "code": "3991",
-      "name": "Ｇ－ウォンテッドリー",
-      "title": "当社サービスへの不正アクセスに関するお知らせ（続報）",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225503529.pdf",
-      "pubdate": "2026-12-25 19:00:00"
+      "code": "16724",
+      "name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "url": "https://www.release.tdnet.info/inbs/140120261227504156.pdf",
+      "pubdate": "2026-12-28T08:30:00+09:00"
     },
     {
-      "code": "4714",
-      "name": "リソー教育Ｇ",
-      "title": "株式併合並びに単元株式数の定めの廃止及び定款の一部変更に関する臨時株主総会開催のお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504180.pdf",
-      "pubdate": "2026-12-25 19:00:00"
+      "code": "195A",
+      "name": "Ｇ－ＭＵＳＣＡＴ　Ｇ",
+      "title": "［開示事項の経過］第三者割当による新株式の払込みの状況に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261227504248.pdf",
+      "pubdate": "2026-12-28T08:30:00+09:00"
     },
     {
-      "code": "4714",
-      "name": "リソー教育Ｇ",
-      "title": "自己株式の消却に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504193.pdf",
-      "pubdate": "2026-12-25 19:00:00"
+      "code": "219A",
+      "name": "Ｇ－ハートシード",
+      "title": "他家iPS細胞由来心筋球「remumiocel」の先駆け総合評価相談および 同相談における「非臨床」「品質」区分の開始に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261223501390.pdf",
+      "pubdate": "2026-12-28T08:30:00+09:00"
     },
     {
-      "code": "5129",
-      "name": "Ｇ－ＦＩＸＥＲ",
-      "title": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報）",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504065.pdf",
-      "pubdate": "2026-12-25 19:00:00"
-    },
-    {
-      "code": "6699",
-      "name": "ダイヤＨＤ",
-      "title": "コミットメントライン契約の更新に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504168.pdf",
-      "pubdate": "2026-12-25 19:00:00"
-    },
-    {
-      "code": "1596",
-      "name": "ＮＺＡＭ　Ｅｘ―Ｆ",
-      "title": "弊社ＥＴＦの基準価額と市場価格の重要な乖離についてのお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504191.pdf",
-      "pubdate": "2026-12-25 18:45:00"
-    },
-    {
-      "code": "648A",
-      "name": "Ｇ－ルクレ",
-      "title": "事業計画及び成長可能性に関する事項",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504116.pdf",
-      "pubdate": "2026-12-25 18:01:00"
-    },
-    {
-      "code": "7044",
-      "name": "ピアラ",
-      "title": "株主優待制度の継続に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504123.pdf",
-      "pubdate": "2026-12-25 18:00:00"
-    },
-    {
-      "code": "7793",
-      "name": "Ｇ－イメージマジック",
-      "title": "海外子会社設立に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225503635.pdf",
-      "pubdate": "2026-12-25 18:00:00"
-    },
-    {
-      "code": "3549",
-      "name": "クスリのアオキＨＤ",
-      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504141.pdf",
-      "pubdate": "2026-12-25 17:45:00"
-    },
-    {
-      "code": "6085",
-      "name": "Ｇ－アーキテクツＳＪ",
-      "title": "主要株主である筆頭株主の異動に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504121.pdf",
-      "pubdate": "2026-12-25 17:40:00"
-    },
-    {
-      "code": "9259",
-      "name": "Ｇ－タカヨシＨＤ",
-      "title": "代表取締役の異動に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504104.pdf",
-      "pubdate": "2026-12-25 17:35:00"
-    },
-    {
-      "code": "6479",
-      "name": "ミネベアミツミ",
-      "title": "指名・報酬委員会の改編について",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261224503142.pdf",
-      "pubdate": "2026-12-25 17:30:00"
-    },
-    {
-      "code": "9335",
-      "name": "Ｐ－テクノＣ",
-      "title": "(再訂正)「2026年9月期　決算短信〔日本基準〕(非連結)」の一部訂正について",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261224503025.pdf",
-      "pubdate": "2026-12-25 17:30:00"
-    },
-    {
-      "code": "2152",
-      "name": "幼児活動研究会",
-      "title": "当社顧客向けWebサイトへの不正アクセスに関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504099.pdf",
-      "pubdate": "2026-12-25 17:10:00"
-    },
-    {
-      "code": "244A",
-      "name": "Ｇ－グロースエクスパ",
-      "title": "譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504101.pdf",
-      "pubdate": "2026-12-25 17:05:00"
-    },
-    {
-      "code": "229A",
-      "name": "Ｐ－アスミＨＤ",
-      "title": "株式の上場廃止及び株式の取扱いに関するお知らせとご挨拶",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225503195.pdf",
-      "pubdate": "2026-12-25 17:00:00"
-    },
-    {
-      "code": "259A",
-      "name": "ケイ・ウノ",
-      "title": "事業計画及び成長可能性に関する事項",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225503891.pdf",
-      "pubdate": "2026-12-25 17:00:00"
-    },
-    {
-      "code": "259A",
-      "name": "ケイ・ウノ",
-      "title": "新株予約権(無償ストック・オプション)の発行内容確定に関するお知らせ",
-      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261225504043.pdf",
-      "pubdate": "2026-12-25 17:00:00"
+      "code": "4427",
+      "name": "Ｇ－ＥｄｕＬａｂ",
+      "title": "京都大学「COPEプロジェクト」の文化芸術活動基盤強化基金クリエイター等育成支援への採択及び当社の連携機関としての参画に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261227504256.pdf",
+      "pubdate": "2026-12-28T08:30:00+09:00"
     }
   ]
 }
